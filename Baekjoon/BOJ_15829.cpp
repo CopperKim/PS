@@ -12,7 +12,7 @@ int main() {
     long long result = 0; 
 
     for(int i=n-1; i>=0; i--) {
-        result = result * 31 + (S[i] - 'a' + 1); 
+        result = (result * 31 + (S[i] - 'a' + 1)) % 1234567891; 
     }
 
     cout << result << endl; 
