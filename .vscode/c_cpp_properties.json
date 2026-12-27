@@ -5,10 +5,14 @@
             "includePath": [
                 "${workspaceFolder}/**"
             ],
-            "compilerPath": "/usr/bin/clang++",
+            "compilerPath": "/opt/homebrew/opt/gcc/bin/g++-16",
+            "compilerArgs": [
+                "-isysroot",
+                "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
+            ],
             "cStandard": "c17",
             "cppStandard": "c++17",
-            "intelliSenseMode": "macos-clang-arm64"
+            "intelliSenseMode": "macos-gcc-arm64"
         },
         {
             "name": "Win32",
